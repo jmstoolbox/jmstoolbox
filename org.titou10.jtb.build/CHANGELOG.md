@@ -1,3 +1,14 @@
+2027-??-?? v8.4.0
+-----------------
+- Important Changes
+    -
+- Improvements:
+    -
+- Bugs fixed:
+    -
+- Other:  
+    -
+
 2026-12-09 v8.3.0
 -----------------
 - Bugs fixed:
