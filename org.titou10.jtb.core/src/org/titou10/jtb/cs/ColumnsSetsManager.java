@@ -184,7 +184,7 @@ public class ColumnsSetsManager {
    }
 
    public List<ColumnsSet> getColumnsSets() {
-      return columnsSets;
+      return columnsSets.stream().sorted(COLUMNSSETS_COMPARATOR).toList();
    }
 
    public ColumnsSet getColumnsSet(String csName) {

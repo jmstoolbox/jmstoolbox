@@ -169,11 +169,11 @@ public class VariablesManager {
    public void reloadConfig() {
       variables = new ArrayList<>(variablesDef.getVariable());
       variables.addAll(buildSystemVariables());
-      variables.sort(Comparator.comparing(Variable::getName));
+      variables.sort(VARIABLE_COMPARATOR);
    }
 
    public List<Variable> getVariables() {
-      return variables;
+      return variables.stream().sorted(VARIABLE_COMPARATOR).toList();
    }
 
    // ---------------------------
