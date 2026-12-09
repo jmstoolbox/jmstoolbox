@@ -251,7 +251,7 @@ public class VisualizersManager {
    // ---------------
 
    public List<Visualizer> getVisualisers() {
-      return visualizers.stream().sorted(VISUALIZER_COMPARATOR).toList();
+      return visualizers;
    }
 
    // For now, the user can not create all kinds

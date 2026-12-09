@@ -173,7 +173,7 @@ public class VariablesManager {
    }
 
    public List<Variable> getVariables() {
-      return variables.stream().sorted(VARIABLE_COMPARATOR).toList();
+      return variables;
    }
 
    // ---------------------------
