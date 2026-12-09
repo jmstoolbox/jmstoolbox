@@ -1,21 +1,17 @@
-2026-??-?? v8.3.0
-------------------
-- Important Changes
-    - 
-- New features:
-    - 
+2026-12-09 v8.3.0
+-----------------
 - Bugs fixed:
     - Fixes #215: ActiveMQ: Dependencies missing for accessing remote ActiveMQ server
     - Fixes #208: IBM MQ: Q Aliases to Topics do not respect JMS contract, causing major server stress when accessed by JTB 
-    - ActiveMQ: Without JMX: Mitigate the fact that queues and topics are asynchronoulsy discovered 
-    - Variables sorted on name only instead of type/name
+    - Fixes #211: ActiveMQ: Without JMX: Mitigate the fact that queues and topics are asynchronoulsy discovered 
+    - Variables only sorted on names instead of type/names
 - Other:  
     - Upgraded Apache ActiveMQ jars to v5.19.12   
     - Upgraded eclipse RCP to v2026-12 (v4.42)
-    - Upgraded JRE to v25.0.5
+    - Upgraded JRE to v25.0.5.1
     
 2026-09-11 v8.2.0
-------------------
+-----------------
 - Other: 
     - Upgraded Apache Artemis 2.x jars to v2.56.0
     - Upgraded Apache ActiveMQ jars to v5.19.11
@@ -25,7 +21,7 @@
     - Upgraded JRE to v25.0.4.1
 
 2026-06-11 v8.1.0
-------------------
+-----------------
 - Other: 
     - Upgraded Apache Artemis 2.x jars to v2.54.0
     - Upgraded Apache ActiveMQ jars to v5.19.7 single jar
@@ -34,7 +30,7 @@
     - Upgraded JRE to v25.0.3
 
 2026-03-13 v8.0.0
-------------------
+-----------------
 - Important Changes
     - JMSToolBox v8.x now requires Java 25 to run (jre is bundled with JMSToolBox)
 - Other: 
@@ -44,7 +40,7 @@
     - Upgraded GraalVM jars to v25.0.2
     
 2025-12-17 v7.4.0
-------------------
+-----------------
 - Improvements:
     - Implements #201: Added a tab in message viewer pane to display text JSON messages in Tree (@Thomas Jancar)
     - Implements #205: IBM MQ: Add "SSL Peer Name" attribute as connection property
@@ -59,7 +55,7 @@
     - Upgraded JRE to v21.0.9
 
 2025-09-17 v7.3.0
-------------------
+-----------------
 - New features:
     - Resolves #200: Possibility to filter destinations on connect for some QMs
     - Possibility to filter destinations on connect for Artemis 2 connections
@@ -70,7 +66,7 @@
     - Upgraded JRE to v21.0.8
     
 2025-06-11 v7.2.0
-------------------
+-----------------
 - New features:
     - Allow variable in user properties and JMS properties of type String (Closes #189 and #186)
 - Bugs fixed:
@@ -84,7 +80,7 @@
     - Upgraded JRE to v21.0.7
 
 2025-03-18 v7.1.0
-------------------
+-----------------
 - New features:
     - Variables: added a new variable of kind string/UUID and a corresponding system variable
 - Bugs fixed:
@@ -97,7 +93,7 @@
     - Upgraded JRE to v21.0.6
         
 2024-12-06 v7.0.0
-------------------
+-----------------
 - Important Changes
     - JMSToolBox v7.x now requires Java 21 to run (jre is included is the bundle)
 - New features:
@@ -114,7 +110,7 @@
     - Upgraded JRE to v21.0.5
     
 2024-09-12 v6.7.0
-------------------
+-----------------
 - New features:
     - Artemis 2.x: added "trustStoreType" property
 - Other:  
@@ -122,7 +118,7 @@
     - Upgraded eclipse RCP to v2024-09 (v4.33)
 
 2024-06-20 v6.6.0
-------------------
+-----------------
 - Bugs fixed:
     - Fixes #171: Handle various CR for text messages + monospaced font thanks to pmias
     - Fixes #166: Azure ServiceBus: missing netty dependencies
@@ -134,7 +130,7 @@
     - Upgraded JRE to v17.0.11
 
 2024-03-26 v6.5.0
-------------------
+-----------------
 - Bugs fixed:
     - Fixes #163: ActiveMQ: browser.getEnumeration().nextElement() can be null where it shouldn't
 - Other:    
@@ -145,7 +141,7 @@
     - Upgraded JRE to v17.0.10
 
 2024-01-18 v6.4.0
-------------------
+-----------------
 - Bugs fixed:
     - Fixes #154: Software AG Universal Messaging: Fix public changes with v10.15+
 - Other:    
@@ -155,7 +151,7 @@
     - Upgraded JRE to v17.0.9
 
 2023-09-14 v6.3.0
-------------------
+-----------------
 - New features:
     - Export message payload in batch
     - Export message as templates in batch (Closes #52)
@@ -171,7 +167,7 @@
     - Refactored export message payload
     
 2023-05-18 v6.2.0
-------------------
+-----------------
 - Important Changes
     - All flavors of JMSToolBox (linux, macos, windows) are now bundled with a JRE
     - The executable bit on the JMSToolBox executable for linux and macos is now set, so not need to set it manually after install
@@ -185,7 +181,7 @@
     - Upgraded eclipse tycho to v3.0.4 (build system)
 
 2023-03-16 v6.1.0
-------------------
+-----------------
 - Bugs fixed:
     - Message Browser: JMS Headers and properties were not updated properly in the 
     - Message Browser: Wrong colors in dark mode on linux 
@@ -198,7 +194,7 @@
     - Upgraded eclipse tycho to v3.0.3 (build system)
 
 2022-12-29 v6.0.0
-------------------
+-----------------
 - Important Changes
     - JMSToolBox v6.x now requires Java 17 to run
 - Bugs fixed:
