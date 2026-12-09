@@ -5,6 +5,7 @@
 - New features:
     - 
 - Bugs fixed:
+    - Fixes #215: ActiveMQ: Dependencies missing for accessing remote ActiveMQ server
     - Fixes #208: IBM MQ: Q Aliases to Topics do not respect JMS contract, causing major server stress when accessed by JTB 
     - ActiveMQ: Without JMX: Mitigate the fact that queues and topics are asynchronoulsy discovered 
     - Variables sorted on name only instead of type/name
