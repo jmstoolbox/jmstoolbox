@@ -7,7 +7,7 @@
 - Bugs fixed:
     -
 - Other:  
-    -
+    - Upgraded Apache Artemis 2.x jars to v2.58.0
 
 2026-12-09 v8.3.0
 -----------------
