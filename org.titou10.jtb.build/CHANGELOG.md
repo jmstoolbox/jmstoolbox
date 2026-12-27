@@ -8,6 +8,7 @@
     -
 - Other:  
     - Upgraded Apache Artemis 2.x jars to v2.58.0
+    - Upgraded Apache ActiveMQ jars to v5.19.13
 
 2026-12-09 v8.3.0
 -----------------
